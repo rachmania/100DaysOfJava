@@ -11,7 +11,7 @@ A structured 100-day Java roadmap running from **December 18, 2026** through **M
 
 ### Phase 1: Foundations & Control Flow (Days 1–17)
 
-- [ ] **Day 1 (Dec 18):** Create GitHub repo (with `README.md` and `.gitignore`); clone project locally (using Maven); read command-line arguments (`args`) and print `java.version`, `os.name`, and `user.dir`
+- [X] **Day 1 (Dec 18):** Create GitHub repo (with `README.md` and `.gitignore`); clone project locally (using Maven); read command-line arguments (`args`) and print `java.version`, `os.name`, and `user.dir`
 - [ ] **Day 2 (Dec 20):** Primitive types (`int`, `double`, `boolean`, `char`) and `var` local type inference
 - [ ] **Day 3 (Dec 21):** Arithmetic, comparison, and logical operators in a tip calculator
 - [ ] **Day 4 (Dec 22):** Reading console input with `Scanner` and formatting output with `System.out.printf`

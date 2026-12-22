@@ -1,6 +1,6 @@
-package com.onehundreddays;
+package com.onehundreddays.phaseOne;
 
-public class DayTwo {
+public class DayOne {
     public static void main(String[] args) {
         //  Print out system properties
         System.out.println("\nSystem Properties:");
