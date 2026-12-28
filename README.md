@@ -16,7 +16,7 @@ A structured 100-day Java roadmap running from **December 18, 2026** through **M
 - [X] **Day 3 (Dec 21):** Arithmetic, comparison, and logical operators in a tip calculator
 - [X] **Day 4 (Dec 22):** Reading console input with `Scanner` and formatting output with `System.out.printf`
 - [X] **Day 5 (Dec 23):** `String` methods (`trim`, `substring`, `replace`, `equals` vs `==`)
-- [ ] **Day 6 (Dec 24):** Text blocks (`"""`) and `StringBuilder` for multi-line output
+- [X] **Day 6 (Dec 24):** Text blocks (`"""`) and `StringBuilder` for multi-line output
 - [ ] **Day 7 (Dec 25):** `if` / `else if` / `else` branching with a grade classifier
 - [ ] **Day 8 (Dec 26):** Modern `switch` expressions returning values with arrow (`->`) cases
 - [ ] **Day 9 (Dec 27):** `for` loops and multiplication tables
