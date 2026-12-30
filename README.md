@@ -18,7 +18,7 @@ A structured 100-day Java roadmap running from **December 18, 2026** through **M
 - [X] **Day 5 (Dec 23):** `String` methods (`trim`, `substring`, `replace`, `equals` vs `==`)
 - [X] **Day 6 (Dec 24):** Text blocks (`"""`) and `StringBuilder` for multi-line output
 - [X] **Day 7 (Dec 25):** `if` / `else if` / `else` branching with a grade classifier
-- [ ] **Day 8 (Dec 26):** Modern `switch` expressions returning values with arrow (`->`) cases
+- [X] **Day 8 (Dec 26):** Modern `switch` expressions returning values with arrow (`->`) cases
 - [ ] **Day 9 (Dec 27):** `for` loops and multiplication tables
 - [ ] **Day 10 (Dec 28):** `while` and `do-while` loops in a number-guessing game
 - [ ] **Day 11 (Dec 29):** Nested loops, `break`, and `continue` with ASCII grid patterns
